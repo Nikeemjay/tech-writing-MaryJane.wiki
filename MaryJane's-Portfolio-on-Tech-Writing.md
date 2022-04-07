@@ -1,4 +1,11 @@
-# Steps to Unlocking your Samsung A70
+# Table of Contents
+1. [My Topic Title](#Title-of-my-document)
+
+
+
+
+
+#Steps to Unlocking your Samsung A70
 ## Using Passcode
 Click on settings
 
@@ -10,3 +17,7 @@ Click on settings
 |Using a face card | do not wear any accessory that may cover your face or parts of your face while holding your phone up to save your portrait |
 
 ![face card](https://github.com/Nikeemjay/tech-writing-MaryJane/blob/main/WIN_20220406_19_53_57_Pro.jpg)
+
+[nikeemjay@gmail.com](mailto:nikeemjay@gmail.com)
+z
+
